@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Caacupe+One&family=M+PLUS+U:wght@100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Permanent+Marker&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+.merriweather-<uniquifier> {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    
+}
+    
+    .permanent-marker-regular {
+  font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1{
+    color: palevioletred;
+}
+
+.container{
+     background-color: aquamarine;
+        
+}
+    
+    .img-50{
+       width: 50%;
+    }
+
+.bg-lightblue{
+    background-color: lightblue;
+}
+
+.padding-20{
+    padding: 20px;
+}
+
+.princess-box{
+    padding: 20px;
+    color: navy;
+    font-size: 14px;
+}
